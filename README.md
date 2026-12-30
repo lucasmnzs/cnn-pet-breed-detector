@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/capa.svg" width="760" alt="Dois cães e dois gatos em pixel art. Três têm a raça reconhecida e um tem uma interrogação">
+  <img src="docs/capa.svg" width="760" alt="Uma gatinha tigrada, um Border Collie, um gato laranja e um pitbull em pixel art. Os três primeiros estão reconhecidos, e o pitbull tem confiança baixa e uma interrogação">
 </p>
 
 # Que raça é essa?
