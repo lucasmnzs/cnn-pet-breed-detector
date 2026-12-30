@@ -1,0 +1,10 @@
+dados/
+modelos/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+# anotações internas
+diario/
+detalhamento.md
+docs/barreiras/

@@ -1,0 +1,31 @@
+# Todos os números que mudam o resultado ficam aqui. Mudou algo, os resultados precisam ser refeitos.
+sorteio = 42
+
+[dados]
+validacao = 0.20              # parte do treino que vira validação, em cada raça
+semelhanca = 0.90             # acima disso, duas fotos contam como a mesma
+semelhanca_mesma_raca = 0.80  # corte mais rígido dentro da raça
+
+[foto]
+lado = 224                    # tamanho que a rede recebe
+menor_lado = 256              # tamanho antes do recorte do centro
+media = [0.485, 0.456, 0.406] # cores usadas no treino original das redes prontas
+desvio = [0.229, 0.224, 0.225]
+
+[simples]                     # a rede pronta não muda; só a camada final aprende
+penalidade = 100.0
+
+[completo]                    # a rede inteira é ajustada
+lote = 32
+voltas_a = 3                  # só a camada final
+voltas_b = 8                  # a rede inteira
+paciencia = 3                 # voltas sem melhora antes de parar, na segunda metade da etapa B
+passo_a = 2e-3
+passo_b_corpo = 1e-4
+passo_b_final = 3e-4
+
+[recusa]                      # regra "Equilibrada", escolhida em 30/12/2026, antes do teste final
+temperatura = 0.676           # acerta a confiança sem mudar a ordem das raças
+bicho = 0.10                  # chance mínima de haver um cão ou gato na foto
+confianca = 0.60              # confiança mínima na primeira raça
+outra_raca = 0.50             # a partir daqui, a rede pronta acusa um cão fora da lista

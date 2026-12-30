@@ -1,0 +1,211 @@
+{
+ "arquivo": "racas.onnx",
+ "bytes": 21337111,
+ "sha256": "3e1c65058797508095babdccde869fc39a761343eca73f0cf75ddc96ae7e30b2",
+ "lado": 224,
+ "menor_lado": 256,
+ "regra": {
+  "temperatura": 0.676,
+  "bicho": 0.1,
+  "confianca": 0.6,
+  "outra_raca": 0.5
+ },
+ "racas": [
+  {
+   "id": "Abyssinian",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "american_bulldog",
+   "especie": "cao",
+   "na_imagenet": false
+  },
+  {
+   "id": "american_pit_bull_terrier",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "basset_hound",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "beagle",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "Bengal",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "Birman",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "Bombay",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "boxer",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "British_Shorthair",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "chihuahua",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "Egyptian_Mau",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "english_cocker_spaniel",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "english_setter",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "german_shorthaired",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "great_pyrenees",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "havanese",
+   "especie": "cao",
+   "na_imagenet": false
+  },
+  {
+   "id": "japanese_chin",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "keeshond",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "leonberger",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "Maine_Coon",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "miniature_pinscher",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "newfoundland",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "Persian",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "pomeranian",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "pug",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "Ragdoll",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "Russian_Blue",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "saint_bernard",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "samoyed",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "scottish_terrier",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "shiba_inu",
+   "especie": "cao",
+   "na_imagenet": false
+  },
+  {
+   "id": "Siamese",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "Sphynx",
+   "especie": "gato",
+   "na_imagenet": false
+  },
+  {
+   "id": "staffordshire_bull_terrier",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "wheaten_terrier",
+   "especie": "cao",
+   "na_imagenet": true
+  },
+  {
+   "id": "yorkshire_terrier",
+   "especie": "cao",
+   "na_imagenet": true
+  }
+ ],
+ "teste": {
+  "fotos": 3669,
+  "acerto": 0.9297,
+  "ic95": [
+   0.921,
+   0.9375
+  ],
+  "acerto_entre_3": 0.9916,
+  "respondidas": 0.9286,
+  "acerto_nas_respondidas": 0.9507
+ }
+}

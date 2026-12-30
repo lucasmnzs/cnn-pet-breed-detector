@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.onnx binary
+*.wasm binary
+*.npz binary
+*.png binary
+site/ort/* -text linguist-vendored
+*.ipynb linguist-documentation

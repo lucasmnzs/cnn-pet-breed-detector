@@ -1,0 +1,112 @@
+{
+  "parte": "teste",
+  "acerto": {
+    "quantas": 3411,
+    "total": 3669,
+    "valor": 0.9297,
+    "ic95": [
+      0.921,
+      0.9375
+    ]
+  },
+  "acerto_entre_3": {
+    "quantas": 3638,
+    "total": 3669,
+    "valor": 0.9916,
+    "ic95": [
+      0.988,
+      0.994
+    ]
+  },
+  "acertou_se_e_cao_ou_gato": {
+    "quantas": 3667,
+    "total": 3669,
+    "valor": 0.9995,
+    "ic95": [
+      0.998,
+      0.9999
+    ]
+  },
+  "f1_medio": 0.9286,
+  "auc_media_por_raca": 0.9987,
+  "auc_todas_juntas": 0.9991,
+  "erro_log": 0.2224,
+  "erro_de_calibracao": 0.0083,
+  "erro_de_calibracao_sem_ajuste": 0.0566,
+  "regra": {
+    "respondidas": {
+      "quantas": 3407,
+      "total": 3669,
+      "valor": 0.9286,
+      "ic95": [
+        0.9198,
+        0.9365
+      ]
+    },
+    "acerto_nas_respondidas": {
+      "quantas": 3239,
+      "total": 3407,
+      "valor": 0.9507,
+      "ic95": [
+        0.9429,
+        0.9575
+      ]
+    },
+    "certas_recusadas": {
+      "quantas": 172,
+      "total": 3669,
+      "valor": 0.0469,
+      "ic95": [
+        0.0405,
+        0.0542
+      ]
+    }
+  },
+  "fotos_de_fora_recusadas": {
+    "fora_da_lista": {
+      "quantas": 27,
+      "total": 44,
+      "valor": 0.6136,
+      "ic95": [
+        0.4662,
+        0.7428
+      ]
+    },
+    "outro_animal": {
+      "quantas": 20,
+      "total": 20,
+      "valor": 1.0,
+      "ic95": [
+        0.8389,
+        1.0
+      ]
+    },
+    "objeto": {
+      "quantas": 26,
+      "total": 26,
+      "valor": 1.0,
+      "ic95": [
+        0.8713,
+        1.0
+      ]
+    },
+    "caes_fora_da_lista": {
+      "quantas": 21,
+      "total": 32,
+      "valor": 0.6562,
+      "ic95": [
+        0.4831,
+        0.7959
+      ]
+    },
+    "gatos_fora_da_lista": {
+      "quantas": 6,
+      "total": 12,
+      "valor": 0.5,
+      "ic95": [
+        0.2538,
+        0.7462
+      ]
+    }
+  }
+}

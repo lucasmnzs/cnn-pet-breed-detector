@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Que raça é essa?</title>
+<meta name="description" content="Envie a foto de um cão ou gato e uma rede neural diz a raça, entre 37. Tudo roda no seu aparelho.">
+<meta name="theme-color" content="#2b2233">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<script type="module" src="js/tela.js"></script>
+</head>
+<body>
+<header>
+  <img src="icone.svg" width="64" height="64" alt="">
+  <div>
+    <h1>Que raça é essa?</h1>
+    <p>Uma rede neural reconhece 37 raças de cães e gatos pela foto.</p>
+  </div>
+</header>
+
+<main>
+  <section class="quadro" id="area" aria-label="Foto">
+    <label class="soltar" for="arquivo" id="soltar">
+      <img src="icone.svg" width="160" height="160" alt="" id="mascote">
+      <canvas id="foto" hidden role="img" aria-label="A sua foto"></canvas>
+      <span class="botao" id="escolher">Escolher uma foto</span>
+      <span class="dica" id="dica">Ou arraste a foto até aqui. Funciona melhor com um bicho só, de perto.</span>
+    </label>
+    <input type="file" id="arquivo" accept="image/*">
+  </section>
+
+  <section class="quadro" aria-label="Resposta">
+    <div id="inicio">
+      <h2>A foto não sai do seu aparelho</h2>
+      <p>A rede é baixada para o seu navegador e trabalha aí mesmo. Nenhuma foto é enviada ou guardada.</p>
+      <p>Na primeira foto, o navegador baixa <strong id="tamanho">cerca de 36 MB</strong>. No celular, prefira o Wi-Fi.</p>
+    </div>
+    <div id="espera" hidden>
+      <h2 id="passo">Baixando a rede</h2>
+      <progress id="barra" max="1" value="0" aria-labelledby="passo"></progress>
+      <p id="quanto"></p>
+    </div>
+    <div id="resposta" hidden tabindex="-1" aria-live="polite">
+      <h2 id="titulo"></h2>
+      <p id="explica"></p>
+      <ol id="racas"></ol>
+      <p class="miudo" id="tempo"></p>
+    </div>
+  </section>
+
+  <section class="quadro largo">
+    <h2>As 37 raças que ela conhece</h2>
+    <p>Labrador, Golden Retriever, Poodle, Shih Tzu, Pastor Alemão e vira-lata <strong>não estão na lista</strong>. Com eles, o certo é
+      ela dizer "não reconheci", mas às vezes ela erra e aponta uma raça parecida.</p>
+    <div class="listas">
+      <div><h3>Gatos</h3><ul id="gatos"></ul></div>
+      <div><h3>Cães</h3><ul id="caes"></ul></div>
+    </div>
+  </section>
+
+  <section class="quadro largo">
+    <h2>Dá para confiar?</h2>
+    <dl id="numeros"></dl>
+    <p>Medido em fotos que a rede nunca tinha visto. O acerto com fotos de visitantes ainda não foi medido. A resposta vem da aparência
+      e não substitui um teste de pedigree.</p>
+  </section>
+
+  <section class="quadro largo">
+    <h2>O que é pronto e o que foi feito aqui</h2>
+    <p><strong>Pronto:</strong> a rede EfficientNet-B0, treinada pelo <a href="https://github.com/pytorch/vision">torchvision</a> com
+      a ImageNet, as fotos <a href="https://www.robots.ox.ac.uk/~vgg/data/pets/">Oxford-IIIT Pet</a>, de Parkhi e colegas
+      (CC BY-SA 4.0), e o <a href="https://onnxruntime.ai/">ONNX Runtime Web</a>, que roda a rede no navegador (licença MIT).</p>
+    <p><strong>Feito aqui:</strong> o treino da parte final para as 37 raças, a limpeza das fotos repetidas, a regra do "não
+      reconheci", as medições e este site.</p>
+    <p><strong>Privacidade:</strong> não há cadastro, cookies nem contagem de visitas neste site. A foto fica no seu aparelho. A
+      Cloudflare, que hospeda a página, recebe o endereço de internet de quem visita, como acontece em qualquer site.</p>
+    <p>Projeto de estudo de <a href="https://github.com/lucasmnzs">Lucas Menezes</a>, sem fins comerciais.</p>
+  </section>
+</main>
+<noscript>Este site precisa de JavaScript para rodar a rede no seu aparelho.</noscript>
+</body>
+</html>

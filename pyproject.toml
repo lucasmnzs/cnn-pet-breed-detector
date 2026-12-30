@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "racas"
+description = "Reconhece 37 raças de cães e gatos por foto, com a rede rodando no navegador"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Lucas Menezes" }]
+dynamic = ["version"]
+dependencies = ["torch", "torchvision", "scikit-learn", "scipy", "numpy", "pillow", "matplotlib", "onnx", "onnxruntime"]
+
+[tool.setuptools.dynamic]
+version = { attr = "racas.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
