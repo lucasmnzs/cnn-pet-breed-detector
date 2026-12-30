@@ -6,6 +6,10 @@
 
 **Envie a foto de um cão ou gato. Uma rede neural diz a raça, entre 37, ou admite que não reconheceu.**
 
+### [Abrir o site](https://que-raca-e-essa.lucca-menezes.workers.dev/)
+
+Abre direto no navegador, sem instalar nada. Na primeira foto, o navegador baixa 36 MB, então prefira o Wi-Fi.
+
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-treino-EE4C2C?logo=pytorch&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX-no_navegador-005CED?logo=onnx&logoColor=white)
